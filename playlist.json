@@ -1,0 +1,3751 @@
+{
+  "entity_type": "playlist_schema",
+  "id": "8c0cd869-7467-4b27-9a75-69dc85ae3bb0",
+  "name": "ソフトバレー大会",
+  "playlist_clips": [
+    {
+      "clip": {
+        "status": "streaming",
+        "title": "お見合い注意",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "ac9cc513-8325-495f-a5bd-03ce02118ed4",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/?item_id=ac9cc513-8325-495f-a5bd-03ce02118ed4",
+        "image_url": "image/image_ac9cc513-8325-495f-a5bd-03ce02118ed4.jpeg",
+        "image_large_url": "image_large/image_large_ac9cc513-8325-495f-a5bd-03ce02118ed4.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop feel-good dance-pop with bouncy mid-tempo four-on-the-floor and handclap syncopation; verse rides playful bass and tight rhythm guitar, pre-chorus strips to snapped percussion and rising synths, chorus opens with stacked gang vocals and bright brass hits. Lead vocal is close-mic and chatty with doubled hook words, short ad-lib echoes in parentheses, a whistle-like synth tag and claps between lines. Crisp, glossy, stadium-bright mix with punchy low end.",
+          "prompt": "[Verse 1]\\n受付すぎたら\\nもう始まるよ\\n名前より先に\\n目が合うかもね\\n\\nユニフォーム姿\\n妙に似合ってる\\n笑ったタイミング\\n合わせたでしょ\\n\\n[Pre-Chorus]\\nサーブの前に\\n心が跳ねる\\n味方のふりして\\n見られてるかも\\n\\n言い訳したって\\n手遅れかもね\\nほら近づいてくる\\n危険な気配\\n\\n[Chorus]\\nお見合い注意\\nお見合い注意\\n試合より先に\\n恋が来る\\n\\nお見合い注意\\nお見合い注意\\nレシーブのたび\\n胸が鳴る\\n\\n[Verse 2]\\nこっち見ないで\\n見てほしいくせに\\n水を飲む横顔\\nずるいくらいさ\\n\\nボールを追うたび\\n距離が縮まる\\n応援の声まで\\n熱を帯びる\\n\\n「あとでね」なんて\\n言えないまま\\nネットの向こうで\\n笑ってる\\n\\n[Pre-Chorus]\\nサインの前に\\n視線が交わる\\n負けたくないのは\\n点じゃないかも\\n\\nほら心の奥\\nばれてしまうよ\\n赤くなる頬を\\n隠せないね\\n\\n[Chorus]\\nお見合い注意\\nお見合い注意\\n試合より先に\\n恋が来る\\n\\nお見合い注意\\nお見合い注意\\nレシーブのたび\\n胸が鳴る\\n\\n[Bridge]\\n笛が鳴ったら\\n少し近づいて\\n「おつかれさま」を\\nちゃんと伝えて\\n\\n勝っても負けても\\n今日は特別\\n同じ汗のあと\\n同じ空気\\n\\n[Final Chorus]\\nお見合い注意\\nお見合い注意\\n試合のあとにも\\n恋が来る\\n\\nお見合い注意\\nお見合い注意\\nこの一日が\\n忘れられない\\n\\nお見合い注意\\nお見合い注意\\n目が合うたびに\\n始まってる\\n\\n（お見合い注意）\\n（お見合い注意）",
+          "gpt_description_prompt": "会社対抗ソフトバレー大会のテーマソング「お見合い注意」",
+          "type": "gen",
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:27:35.645Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, dance-pop, electropop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": true,
+              "visible": false
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": true,
+              "visible": false
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 0,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトボールスマッシュ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "c3e048ee-ffcb-40a3-9d41-16e191d9788f",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/c3e048ee-ffcb-40a3-9d41-16e191d9788f.mp3",
+        "image_url": "image/image_c3e048ee-ffcb-40a3-9d41-16e191d9788f.jpeg",
+        "image_large_url": "image_large/image_large_c3e048ee-ffcb-40a3-9d41-16e191d9788f.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Upbeat J-Pop, energetic, cheering, synth-pop, bright electric guitar, 160 BPM, sports theme song, male and female group vocals",
+          "prompt": "[Intro]\\n（ホイッスルの音）\\n「ワン、ツー、サン、ハイ！」\\nいけいけ！ 〇〇社！\\n負けるな！ △△部！\\nレッツゴー！\\n\\n[Verse 1]\\n朝の会議の 顔とは違う\\nＴシャツ姿の 課長が跳ねる\\nパソコン捨てて ボールを追えば\\n体育館中 熱気が走る\\n\\n[Pre-Chorus]\\nあっちへフラフラ こっちへフワリ\\nチャンスボールが 舞い降りる\\n誰が行く？ 誰が取る？\\n無言の時間が 命取り\\n\\n[Chorus]\\nお見合い注意！ 遠慮は無用\\n「ハイ！」の声が 未来を拓く\\nお見合い注意！ 譲り合わずに\\nみんなで繋げ 勝利のパスを\\nソフトなボールに 夢を詰め込んで\\n打て！ 渾身のスマッシュ！\\n\\n[Verse 2]\\n名刺交換は 今はいらない\\nコートの中では 誰もが主役\\nミスした仲間を 笑顔で励まし\\n汗を流せば 絆も深まる\\n\\n[Pre-Chorus]\\n右からフラフラ 左へフワリ\\n絶妙なトスが 舞い上がる\\n君が行く？ 僕が取る？\\n視線だけで 会話しちゃダメさ\\n\\n[Chorus]\\nお見合い注意！ 遠慮は無用\\n「ハイ！」の声が 世界を変える\\nお見合い注意！ 譲り合わずに\\nみんなで掴め 優勝カップ\\nソフトなボールに 明日を詰め込んで\\n決めろ！ 友情のポイント！\\n\\n[Bridge]\\n（応援のコール）\\n「ドンマイ！ドンマイ！」\\n「次、一本！」\\n「声出していこう！」\\n\\n[Guitar Solo]\\n\\n[Final Chorus]\\nお見合い注意！ 遠慮は無用\\n「ハイ！」の声が 未来を拓く\\nお見合い注意！ 譲り合わずに\\nみんなで繋げ 勝利のパスを\\nソフトなボールに 夢を詰め込んで\\n打て！ 渾身のスマッシュ！\\n\\n[Outro]\\n（ホイッスルの音）\\nお見合い注意！\\n「お疲れ様でした！」\\n（歓声と拍手）",
+          "gpt_description_prompt": "会社対抗ソフトバレー大会のテーマソング「お見合い注意」",
+          "type": "gen",
+          "duration": 120.2,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:27:35.644Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-Pop, synth-pop, energetic",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 1,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "アタック禁止令",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "dcd0a8d4-dcb8-43f4-b4fe-691caaba5574",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/dcd0a8d4-dcb8-43f4-b4fe-691caaba5574.mp3",
+        "image_url": "image/image_dcd0a8d4-dcb8-43f4-b4fe-691caaba5574.jpeg",
+        "image_large_url": "image_large/image_large_dcd0a8d4-dcb8-43f4-b4fe-691caaba5574.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop anthem with bright four-on-the-floor bounce and handclap groove; verse rides snappy bass and clean guitar stabs, pre-chorus strips to snare rolls and chant-like crowd vocals, chorus hits with stacked harmonies and jumpy synth brass. Lead vocal is close-mic and punchy with shouted doubles on the hook, call-and-response ad-libs in parentheses, rising cymbals into each chorus, whistle accents and short delay throws on the title phrase. Mix is crisp, wide, and festival-bright.",
+          "prompt": "[Verse 1]\\n朝礼終わりで集合\\nユニフォームの袖をまくる\\n会議室の顔は置いて\\n今はコートで勝負する\\n\\nサーブが飛んだら\\n目で追って\\n笑って走って\\nつないでいこう\\n\\n[Pre-Chorus]\\nまだいける\\nもう一本\\n声をそろえて\\n上げていこう\\n\\n[Chorus]\\nアタック禁止令\\nアタック禁止令\\nつなげ、つなげ、最後まで\\nアタック禁止令\\nアタック禁止令\\nみんなで守る勝ちの形\\n(アタック禁止令)\\n\\n[Verse 2]\\n書類よりも軽やかに\\n足音そろえて前へ出る\\n肩書きよりも強いのは\\nひとつのボールを追う気持ち\\n\\nミスしても平気\\n顔を上げて\\n次の一球で\\n取り返そう\\n\\n[Pre-Chorus]\\nまだいける\\nもう一本\\n名前を呼んで\\n走り出そう\\n\\n[Chorus]\\nアタック禁止令\\nアタック禁止令\\nつなげ、つなげ、最後まで\\nアタック禁止令\\nアタック禁止令\\nみんなで守る勝ちの形\\n(アタック禁止令)\\n\\n[Bridge]\\n負けても残る\\nこの一体感\\n肩を並べた\\n今日の景色\\n\\n声が重なれば\\n壁は越えられる\\n明日もきっと\\n笑えるから\\n\\n[Final Chorus]\\nアタック禁止令\\nアタック禁止令\\nつなげ、つなげ、最後まで\\nアタック禁止令\\nアタック禁止令\\nみんなで守る勝ちの形\\nアタック禁止令\\nアタック禁止令\\nコートに響くひとつ声\\n(アタック禁止令)",
+          "gpt_description_prompt": "会社対抗ソフトバレー大会のテーマソング「アタック禁止令」",
+          "type": "gen",
+          "duration": 190.92,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:27:11.799Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, dance-pop, electropop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 2,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "アタック禁止令",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "01a98c0c-b095-4b74-b1d4-59f6f8af534b",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/01a98c0c-b095-4b74-b1d4-59f6f8af534b.mp3",
+        "image_url": "image/image_01a98c0c-b095-4b74-b1d4-59f6f8af534b.jpeg",
+        "image_large_url": "image_large/image_large_01a98c0c-b095-4b74-b1d4-59f6f8af534b.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop anthem with bright four-on-the-floor bounce and handclap groove; verse rides snappy bass and clean guitar stabs, pre-chorus strips to snare rolls and chant-like crowd vocals, chorus hits with stacked harmonies and jumpy synth brass. Lead vocal is close-mic and punchy with shouted doubles on the hook, call-and-response ad-libs in parentheses, rising cymbals into each chorus, whistle accents and short delay throws on the title phrase. Mix is crisp, wide, and festival-bright.",
+          "prompt": "[Verse 1]\\n朝礼終わりで集合\\nユニフォームの袖をまくる\\n会議室の顔は置いて\\n今はコートで勝負する\\n\\nサーブが飛んだら\\n目で追って\\n笑って走って\\nつないでいこう\\n\\n[Pre-Chorus]\\nまだいける\\nもう一本\\n声をそろえて\\n上げていこう\\n\\n[Chorus]\\nアタック禁止令\\nアタック禁止令\\nつなげ、つなげ、最後まで\\nアタック禁止令\\nアタック禁止令\\nみんなで守る勝ちの形\\n(アタック禁止令)\\n\\n[Verse 2]\\n書類よりも軽やかに\\n足音そろえて前へ出る\\n肩書きよりも強いのは\\nひとつのボールを追う気持ち\\n\\nミスしても平気\\n顔を上げて\\n次の一球で\\n取り返そう\\n\\n[Pre-Chorus]\\nまだいける\\nもう一本\\n名前を呼んで\\n走り出そう\\n\\n[Chorus]\\nアタック禁止令\\nアタック禁止令\\nつなげ、つなげ、最後まで\\nアタック禁止令\\nアタック禁止令\\nみんなで守る勝ちの形\\n(アタック禁止令)\\n\\n[Bridge]\\n負けても残る\\nこの一体感\\n肩を並べた\\n今日の景色\\n\\n声が重なれば\\n壁は越えられる\\n明日もきっと\\n笑えるから\\n\\n[Final Chorus]\\nアタック禁止令\\nアタック禁止令\\nつなげ、つなげ、最後まで\\nアタック禁止令\\nアタック禁止令\\nみんなで守る勝ちの形\\nアタック禁止令\\nアタック禁止令\\nコートに響くひとつ声\\n(アタック禁止令)",
+          "gpt_description_prompt": "会社対抗ソフトバレー大会のテーマソング「アタック禁止令」",
+          "type": "gen",
+          "duration": 181.6,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:27:11.799Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, dance-pop, electropop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 3,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サーブ失礼します",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "89cd93ee-e065-4f7e-9c4a-5f0f08341f32",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/89cd93ee-e065-4f7e-9c4a-5f0f08341f32.mp3",
+        "image_url": "image/image_89cd93ee-e065-4f7e-9c4a-5f0f08341f32.jpeg",
+        "image_large_url": "image_large/image_large_89cd93ee-e065-4f7e-9c4a-5f0f08341f32.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Upbeat J-pop with bouncy mid-tempo four-on-the-floor, handclap groove, and playful syncopated bass; verse keeps it light with tight drums, muted guitar chops, and office-collar callouts, pre-chorus strips to toms and rising vocal stacks, chorus opens wide with gang shouts on the hook phrase and bright synth brass stabs. Lead vocal is close-mic and energetic with stacked doubles, short delay throws on key words, and crowd-style ad-libs. Ear candy includes whistle pickups, shoe squeaks, and a vinyl-slap riser into the chorus. Bright, punchy, and stadium-fun.",
+          "prompt": "[Verse 1]\\n会議室抜けて\\n靴ひも結んだら\\n今日の相手は\\nライバルの名刺\\n\\n白い体育館\\n床の木の匂い\\nネクタイ外して\\n目つきが変わる\\n\\nペットボトル握って\\n肩を回したら\\nみんなの表情\\nもう本気だね\\n\\n[Pre-Chorus]\\n窓の外より\\n熱いこのフロア\\n拍手が鳴ったら\\n心は前へ\\n\\nあと一歩だけ\\n息を合わせて\\nその一球に\\n全部かけよう\\n\\n[Chorus]\\nサーブ失礼します\\nサーブ失礼します\\n今、届けるよ\\nこの一球で\\n\\nサーブ失礼します\\nサーブ失礼します\\n負けられないよ\\n会社の誇り\\n\\n[Verse 2]\\n書類の山より\\n高く上げろ腕\\n空調の風より\\n速く走れ\\n\\n受付の笑顔も\\n給湯室の声も\\n今日はコートで\\nひとつになる\\n\\n外回り帰りの\\nスニーカーのまま\\n汗まみれでも\\nまだいけるね\\n\\n[Pre-Chorus]\\n点差が開いても\\n顔は上げて\\n最後の最後に\\n逆転がある\\n\\n呼吸をそろえて\\n声を重ねて\\n次の一手を\\n信じよう\\n\\n[Chorus]\\nサーブ失礼します\\nサーブ失礼します\\n今、届けるよ\\nこの一球で\\n\\nサーブ失礼します\\nサーブ失礼します\\n負けられないよ\\n会社の誇り\\n\\n[Bridge]\\n先輩も後輩も\\n同じコートの上\\n肩書きより先に\\n名前で呼び合う\\n\\n転んでも笑って\\nもう一回立てば\\n今日の景色は\\nきっと変わる\\n\\n[Final Chorus]\\nサーブ失礼します\\nサーブ失礼します\\n今、決めにいく\\nこの一球で\\n\\nサーブ失礼します\\nサーブ失礼します\\n明日も胸張って\\n笑えるように\\n\\nサーブ失礼します\\nサーブ失礼します\\nみんなでつかむ\\n会社の誇り",
+          "gpt_description_prompt": "会社対抗ソフトバレー大会のテーマソング「サーブ失礼します」",
+          "type": "gen",
+          "duration": 214.8,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:26:37.392Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, electropop, upbeat dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 4,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "サーブ失礼します",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "fcd1ab34-e06f-4876-b837-3be870a9872f",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/fcd1ab34-e06f-4876-b837-3be870a9872f.mp3",
+        "image_url": "image/image_fcd1ab34-e06f-4876-b837-3be870a9872f.jpeg",
+        "image_large_url": "image_large/image_large_fcd1ab34-e06f-4876-b837-3be870a9872f.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Upbeat J-pop with bouncy mid-tempo four-on-the-floor, handclap groove, and playful syncopated bass; verse keeps it light with tight drums, muted guitar chops, and office-collar callouts, pre-chorus strips to toms and rising vocal stacks, chorus opens wide with gang shouts on the hook phrase and bright synth brass stabs. Lead vocal is close-mic and energetic with stacked doubles, short delay throws on key words, and crowd-style ad-libs. Ear candy includes whistle pickups, shoe squeaks, and a vinyl-slap riser into the chorus. Bright, punchy, and stadium-fun.",
+          "prompt": "[Verse 1]\\n会議室抜けて\\n靴ひも結んだら\\n今日の相手は\\nライバルの名刺\\n\\n白い体育館\\n床の木の匂い\\nネクタイ外して\\n目つきが変わる\\n\\nペットボトル握って\\n肩を回したら\\nみんなの表情\\nもう本気だね\\n\\n[Pre-Chorus]\\n窓の外より\\n熱いこのフロア\\n拍手が鳴ったら\\n心は前へ\\n\\nあと一歩だけ\\n息を合わせて\\nその一球に\\n全部かけよう\\n\\n[Chorus]\\nサーブ失礼します\\nサーブ失礼します\\n今、届けるよ\\nこの一球で\\n\\nサーブ失礼します\\nサーブ失礼します\\n負けられないよ\\n会社の誇り\\n\\n[Verse 2]\\n書類の山より\\n高く上げろ腕\\n空調の風より\\n速く走れ\\n\\n受付の笑顔も\\n給湯室の声も\\n今日はコートで\\nひとつになる\\n\\n外回り帰りの\\nスニーカーのまま\\n汗まみれでも\\nまだいけるね\\n\\n[Pre-Chorus]\\n点差が開いても\\n顔は上げて\\n最後の最後に\\n逆転がある\\n\\n呼吸をそろえて\\n声を重ねて\\n次の一手を\\n信じよう\\n\\n[Chorus]\\nサーブ失礼します\\nサーブ失礼します\\n今、届けるよ\\nこの一球で\\n\\nサーブ失礼します\\nサーブ失礼します\\n負けられないよ\\n会社の誇り\\n\\n[Bridge]\\n先輩も後輩も\\n同じコートの上\\n肩書きより先に\\n名前で呼び合う\\n\\n転んでも笑って\\nもう一回立てば\\n今日の景色は\\nきっと変わる\\n\\n[Final Chorus]\\nサーブ失礼します\\nサーブ失礼します\\n今、決めにいく\\nこの一球で\\n\\nサーブ失礼します\\nサーブ失礼します\\n明日も胸張って\\n笑えるように\\n\\nサーブ失礼します\\nサーブ失礼します\\nみんなでつかむ\\n会社の誇り",
+          "gpt_description_prompt": "会社対抗ソフトバレー大会のテーマソング「サーブ失礼します」",
+          "type": "gen",
+          "duration": 219.88,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:26:37.392Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, electropop, upbeat dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 5,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ナイスレシーブ賞",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "c386ab18-7e67-4478-a1e9-b28e9020e39d",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/c386ab18-7e67-4478-a1e9-b28e9020e39d.mp3",
+        "image_url": "image/image_c386ab18-7e67-4478-a1e9-b28e9020e39d.jpeg",
+        "image_large_url": "image_large/image_large_c386ab18-7e67-4478-a1e9-b28e9020e39d.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop with bright midtempo bounce, tight four-on-the-floor kick and handclap groove; verse stays nimble with plucked synth and clipped bass, pre-chorus lifts with rising chords and drum fills, chorus opens wide with stacked unison vocals and chanty backing shouts. Add tape-stop turns, sparkly bell accents between lines, and a quick snare pickup into each hook. Crisp, glossy mix with punchy low end and glossy tops.",
+          "prompt": "[Verse 1]\\n朝の体育館\\nきみの影を追う\\n汗が飛んで\\n床が光る\\n\\n指先ひとつで\\n空気が変わる\\n転んでもまだ\\n目はまっすぐ\\n\\n[Pre-Chorus]\\nあきらめ顔の\\nその向こう\\nまだ届くって\\n知ってるよ\\n\\n一歩、もう一歩\\n近づいて\\n胸の奥で\\n鳴る合図\\n\\n[Chorus]\\nナイスレシーブ賞\\nきみが今日の主役\\nナイスレシーブ賞\\nまだ終わらないさ\\nナイスレシーブ賞\\n手を伸ばせば勝てる\\nナイスレシーブ賞\\nそのまま行こうぜ\\n\\n(ナイスレシーブ賞)\\n(ナイスレシーブ賞)\\n\\n[Verse 2]\\n白いライン上\\n小さく笑う\\n悔しさごと\\n握りしめて\\n\\n泥だらけでも\\n顔を上げる\\nきみの背中が\\n風を切る\\n\\n[Pre-Chorus]\\n誰かの声が\\n遠くなっても\\n自分の名前を\\n呼んで\\n\\n迷いの中で\\nひとつだけ\\nまっすぐ残る\\nその手つき\\n\\n[Chorus]\\nナイスレシーブ賞\\nきみが今日の主役\\nナイスレシーブ賞\\nまだ終わらないさ\\nナイスレシーブ賞\\n手を伸ばせば勝てる\\nナイスレシーブ賞\\nそのまま行こうぜ\\n\\n(ナイスレシーブ賞)\\n(ナイスレシーブ賞)\\n\\n[Bridge]\\n落とした日も\\nちゃんと宝物\\n拾い上げた数だけ\\n強くなる\\n\\nまだいけるよ\\nまだいけるよ\\n声を重ねて\\n走り出せ\\n\\n[Final Chorus]\\nナイスレシーブ賞\\nきみが今日の主役\\nナイスレシーブ賞\\nまだ終わらないさ\\nナイスレシーブ賞\\n手を伸ばせば勝てる\\nナイスレシーブ賞\\nそのまま行こうぜ\\n\\n(ナイスレシーブ賞)\\n(ナイスレシーブ賞)",
+          "gpt_description_prompt": "ナイスレシーブ賞",
+          "type": "gen",
+          "duration": 209.36,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:24:54.843Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, dance-pop, electropop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 6,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ナイスレシーブ賞",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "d31d8004-1798-4a75-a635-325c13fcf4ef",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/d31d8004-1798-4a75-a635-325c13fcf4ef.mp3",
+        "image_url": "image/image_d31d8004-1798-4a75-a635-325c13fcf4ef.jpeg",
+        "image_large_url": "image_large/image_large_d31d8004-1798-4a75-a635-325c13fcf4ef.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop with bright midtempo bounce, tight four-on-the-floor kick and handclap groove; verse stays nimble with plucked synth and clipped bass, pre-chorus lifts with rising chords and drum fills, chorus opens wide with stacked unison vocals and chanty backing shouts. Add tape-stop turns, sparkly bell accents between lines, and a quick snare pickup into each hook. Crisp, glossy mix with punchy low end and glossy tops.",
+          "prompt": "[Verse 1]\\n朝の体育館\\nきみの影を追う\\n汗が飛んで\\n床が光る\\n\\n指先ひとつで\\n空気が変わる\\n転んでもまだ\\n目はまっすぐ\\n\\n[Pre-Chorus]\\nあきらめ顔の\\nその向こう\\nまだ届くって\\n知ってるよ\\n\\n一歩、もう一歩\\n近づいて\\n胸の奥で\\n鳴る合図\\n\\n[Chorus]\\nナイスレシーブ賞\\nきみが今日の主役\\nナイスレシーブ賞\\nまだ終わらないさ\\nナイスレシーブ賞\\n手を伸ばせば勝てる\\nナイスレシーブ賞\\nそのまま行こうぜ\\n\\n(ナイスレシーブ賞)\\n(ナイスレシーブ賞)\\n\\n[Verse 2]\\n白いライン上\\n小さく笑う\\n悔しさごと\\n握りしめて\\n\\n泥だらけでも\\n顔を上げる\\nきみの背中が\\n風を切る\\n\\n[Pre-Chorus]\\n誰かの声が\\n遠くなっても\\n自分の名前を\\n呼んで\\n\\n迷いの中で\\nひとつだけ\\nまっすぐ残る\\nその手つき\\n\\n[Chorus]\\nナイスレシーブ賞\\nきみが今日の主役\\nナイスレシーブ賞\\nまだ終わらないさ\\nナイスレシーブ賞\\n手を伸ばせば勝てる\\nナイスレシーブ賞\\nそのまま行こうぜ\\n\\n(ナイスレシーブ賞)\\n(ナイスレシーブ賞)\\n\\n[Bridge]\\n落とした日も\\nちゃんと宝物\\n拾い上げた数だけ\\n強くなる\\n\\nまだいけるよ\\nまだいけるよ\\n声を重ねて\\n走り出せ\\n\\n[Final Chorus]\\nナイスレシーブ賞\\nきみが今日の主役\\nナイスレシーブ賞\\nまだ終わらないさ\\nナイスレシーブ賞\\n手を伸ばせば勝てる\\nナイスレシーブ賞\\nそのまま行こうぜ\\n\\n(ナイスレシーブ賞)\\n(ナイスレシーブ賞)",
+          "gpt_description_prompt": "ナイスレシーブ賞",
+          "type": "gen",
+          "duration": 211,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:24:54.843Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, dance-pop, electropop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 7,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "アタック課長",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "1da55d9a-8d5c-45c7-8258-3ec547fdb309",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/1da55d9a-8d5c-45c7-8258-3ec547fdb309.mp3",
+        "image_url": "image/image_1da55d9a-8d5c-45c7-8258-3ec547fdb309.jpeg",
+        "image_large_url": "image_large/image_large_1da55d9a-8d5c-45c7-8258-3ec547fdb309.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop with punchy four-on-the-floor drums, rubbery bass, clipped rhythm guitar, and bright synth stabs; verse keeps it conversational and tight, pre-chorus strips to handclaps and filtered keys, chorus opens with stacked unison vocals and a chanty hook. Add quick risers into each chorus, a short reverse swell before the title line, and playful ad-libs on the punchlines. Crisp, glossy mix with a wide, energetic top end.",
+          "prompt": "[Verse 1]\\n朝の会議で\\n目が合っただけで\\n空気が変わる\\nあなたは攻める人\\n\\n書類の山も\\n一瞬で越えて\\nこっちはいつも\\n受け止め役さ\\n\\n[Pre-Chorus]\\n止まらない球\\n飛んでくるたび\\n心が少し\\n熱を帯びる\\n\\n名前を呼ばれた\\nその一秒で\\n勝負はもう\\n始まってる\\n\\n[Chorus]\\nアタック課長\\n来い、もっと来い\\nアタック課長\\n受けて立つよ\\n\\nアタック課長\\nその勢いで\\nアタック課長\\n僕も飛ぶよ\\n\\n[Verse 2]\\n昼の廊下で\\n小声の作戦\\n意地と笑いが\\nこぼれ落ちる\\n\\n残業の窓\\n映る横顔\\n負けない気持ち\\nまた上がってく\\n\\n[Pre-Chorus]\\n強い言葉も\\nやさしい沈黙も\\n全部まとめて\\n胸に残る\\n\\nぶつかるたびに\\n近づいていく\\nその距離だけで\\nもう嬉しい\\n\\n[Chorus]\\nアタック課長\\n来い、もっと来い\\nアタック課長\\n受けて立つよ\\n\\nアタック課長\\nその勢いで\\nアタック課長\\n僕も飛ぶよ\\n\\n[Bridge]\\n今日の最後に\\n少しだけ言うよ\\n本当はずっと\\n待っていたんだ\\n\\n強さの奥の\\nまっすぐな目に\\n負けるくらいで\\nちょうどいい\\n\\n[Final Chorus]\\nアタック課長\\n来い、もっと来い\\nアタック課長\\n受けて立つよ\\n\\nアタック課長\\nその勢いで\\nアタック課長\\n僕も飛ぶよ\\n\\nアタック課長\\n心ごと\\nアタック課長\\nもう止まらない",
+          "gpt_description_prompt": "アタック課長とレシーブ部長",
+          "type": "gen",
+          "duration": 157.16,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:24:05.812Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, electropop, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 8,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "アタック課長",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "415c2490-be25-4975-9a49-243c53bbb85e",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/415c2490-be25-4975-9a49-243c53bbb85e.mp3",
+        "image_url": "image/image_415c2490-be25-4975-9a49-243c53bbb85e.jpeg",
+        "image_large_url": "image_large/image_large_415c2490-be25-4975-9a49-243c53bbb85e.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop with punchy four-on-the-floor drums, rubbery bass, clipped rhythm guitar, and bright synth stabs; verse keeps it conversational and tight, pre-chorus strips to handclaps and filtered keys, chorus opens with stacked unison vocals and a chanty hook. Add quick risers into each chorus, a short reverse swell before the title line, and playful ad-libs on the punchlines. Crisp, glossy mix with a wide, energetic top end.",
+          "prompt": "[Verse 1]\\n朝の会議で\\n目が合っただけで\\n空気が変わる\\nあなたは攻める人\\n\\n書類の山も\\n一瞬で越えて\\nこっちはいつも\\n受け止め役さ\\n\\n[Pre-Chorus]\\n止まらない球\\n飛んでくるたび\\n心が少し\\n熱を帯びる\\n\\n名前を呼ばれた\\nその一秒で\\n勝負はもう\\n始まってる\\n\\n[Chorus]\\nアタック課長\\n来い、もっと来い\\nアタック課長\\n受けて立つよ\\n\\nアタック課長\\nその勢いで\\nアタック課長\\n僕も飛ぶよ\\n\\n[Verse 2]\\n昼の廊下で\\n小声の作戦\\n意地と笑いが\\nこぼれ落ちる\\n\\n残業の窓\\n映る横顔\\n負けない気持ち\\nまた上がってく\\n\\n[Pre-Chorus]\\n強い言葉も\\nやさしい沈黙も\\n全部まとめて\\n胸に残る\\n\\nぶつかるたびに\\n近づいていく\\nその距離だけで\\nもう嬉しい\\n\\n[Chorus]\\nアタック課長\\n来い、もっと来い\\nアタック課長\\n受けて立つよ\\n\\nアタック課長\\nその勢いで\\nアタック課長\\n僕も飛ぶよ\\n\\n[Bridge]\\n今日の最後に\\n少しだけ言うよ\\n本当はずっと\\n待っていたんだ\\n\\n強さの奥の\\nまっすぐな目に\\n負けるくらいで\\nちょうどいい\\n\\n[Final Chorus]\\nアタック課長\\n来い、もっと来い\\nアタック課長\\n受けて立つよ\\n\\nアタック課長\\nその勢いで\\nアタック課長\\n僕も飛ぶよ\\n\\nアタック課長\\n心ごと\\nアタック課長\\nもう止まらない",
+          "gpt_description_prompt": "アタック課長とレシーブ部長",
+          "type": "gen",
+          "duration": 169.56,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:24:05.812Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, electropop, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 9,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー協奏曲",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "bd527295-89f2-4abb-a988-900075d1dd7d",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/bd527295-89f2-4abb-a988-900075d1dd7d.mp3",
+        "image_url": "image/image_bd527295-89f2-4abb-a988-900075d1dd7d.jpeg",
+        "image_large_url": "image_large/image_large_bd527295-89f2-4abb-a988-900075d1dd7d.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop ballad with a buoyant mid-tempo swing and soft four-on-the-floor pulse; verse rides piano, handclaps, and light bass; pre-chorus lifts with filtered strings and suspended harmony stacks; chorus opens on wide synth pads, airy doubles, and a chantable group echo. Use bell-like ear candy, a short riser into each chorus, and a warm, glossy mix with close-mic lead vocal and gentle delay throws on key words.",
+          "prompt": "[Verse 1]\\n体育館の床\\n白い線の上\\n君のサーブだけ\\n空気が変わる\\n\\n揺れるポニーテール\\n結んだ手のひら\\nきゅっと握ってる\\n次は私の番\\n\\n[Pre-Chorus]\\n見上げたボールが\\n少しだけ怖い\\nでも君が笑うと\\n胸がほどける\\n\\n声を合わせたら\\n飛べる気がした\\n今ならこの手で\\nつなげるから\\n\\n[Chorus]\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\n一歩ずつ近づく\\n\\nソフトバレー協奏曲\\n落ちてもまた拾う\\nソフトバレー協奏曲\\nまだ終わらない\\n\\n[Verse 2]\\n汗のしずくが\\n頬をつたっても\\nラストの一球に\\n目をそらさない\\n\\nベンチのタオルも\\n息の音さえも\\n全部まとめて\\n今日を鳴らしてる\\n\\n負けそうな時も\\n君は言うんだ\\n「まだいけるよ」\\nそれだけで立てる\\n\\n[Pre-Chorus]\\n指先に残る\\n熱い感触\\n遠くに見えた\\n勝ちの景色\\n\\nためらう心を\\nひとつ飛び越え\\n名前を呼ぶたび\\n強くなれる\\n\\n[Chorus]\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\n一歩ずつ近づく\\n\\nソフトバレー協奏曲\\n落ちてもまた拾う\\nソフトバレー協奏曲\\nまだ終わらない\\n\\n[Bridge]\\n夕方の窓に\\n長くのびた影\\n悔しさも全部\\n汗に溶けてく\\n\\nねえ、次の一点\\nふたりで奪おう\\n息をそろえたら\\n世界は軽い\\n\\n[Final Chorus]\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\n最後まで手を伸ばす\\n\\nソフトバレー協奏曲\\n落ちてもまた拾う\\nソフトバレー協奏曲\\nこの声でつなぐ\\n\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\nずっと終わらない",
+          "gpt_description_prompt": "ソフトバレー協奏曲",
+          "type": "gen",
+          "duration": 217.4,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:23:22.749Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, ballad, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 10,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー協奏曲",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "50866730-6cbb-4514-bbdd-8af787231d51",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/50866730-6cbb-4514-bbdd-8af787231d51.mp3",
+        "image_url": "image/image_50866730-6cbb-4514-bbdd-8af787231d51.jpeg",
+        "image_large_url": "image_large/image_large_50866730-6cbb-4514-bbdd-8af787231d51.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop ballad with a buoyant mid-tempo swing and soft four-on-the-floor pulse; verse rides piano, handclaps, and light bass; pre-chorus lifts with filtered strings and suspended harmony stacks; chorus opens on wide synth pads, airy doubles, and a chantable group echo. Use bell-like ear candy, a short riser into each chorus, and a warm, glossy mix with close-mic lead vocal and gentle delay throws on key words.",
+          "prompt": "[Verse 1]\\n体育館の床\\n白い線の上\\n君のサーブだけ\\n空気が変わる\\n\\n揺れるポニーテール\\n結んだ手のひら\\nきゅっと握ってる\\n次は私の番\\n\\n[Pre-Chorus]\\n見上げたボールが\\n少しだけ怖い\\nでも君が笑うと\\n胸がほどける\\n\\n声を合わせたら\\n飛べる気がした\\n今ならこの手で\\nつなげるから\\n\\n[Chorus]\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\n一歩ずつ近づく\\n\\nソフトバレー協奏曲\\n落ちてもまた拾う\\nソフトバレー協奏曲\\nまだ終わらない\\n\\n[Verse 2]\\n汗のしずくが\\n頬をつたっても\\nラストの一球に\\n目をそらさない\\n\\nベンチのタオルも\\n息の音さえも\\n全部まとめて\\n今日を鳴らしてる\\n\\n負けそうな時も\\n君は言うんだ\\n「まだいけるよ」\\nそれだけで立てる\\n\\n[Pre-Chorus]\\n指先に残る\\n熱い感触\\n遠くに見えた\\n勝ちの景色\\n\\nためらう心を\\nひとつ飛び越え\\n名前を呼ぶたび\\n強くなれる\\n\\n[Chorus]\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\n一歩ずつ近づく\\n\\nソフトバレー協奏曲\\n落ちてもまた拾う\\nソフトバレー協奏曲\\nまだ終わらない\\n\\n[Bridge]\\n夕方の窓に\\n長くのびた影\\n悔しさも全部\\n汗に溶けてく\\n\\nねえ、次の一点\\nふたりで奪おう\\n息をそろえたら\\n世界は軽い\\n\\n[Final Chorus]\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\n最後まで手を伸ばす\\n\\nソフトバレー協奏曲\\n落ちてもまた拾う\\nソフトバレー協奏曲\\nこの声でつなぐ\\n\\nソフトバレー協奏曲\\n君となら行ける\\nソフトバレー協奏曲\\nずっと終わらない",
+          "gpt_description_prompt": "ソフトバレー協奏曲",
+          "type": "gen",
+          "duration": 207.8,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:23:22.749Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, ballad, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 11,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー大作戦",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "8bb0d7c0-3d0f-4adc-8fa6-99e1ff275fd3",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/8bb0d7c0-3d0f-4adc-8fa6-99e1ff275fd3.mp3",
+        "image_url": "image/image_8bb0d7c0-3d0f-4adc-8fa6-99e1ff275fd3.jpeg",
+        "image_large_url": "image_large/image_large_8bb0d7c0-3d0f-4adc-8fa6-99e1ff275fd3.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Alternative Japanese pop with an electro dance beat, mid-tempo and bouncy; verse rides on sparse kick, claps, and rubbery synth plucks; pre-chorus lifts with filtered arpeggios and handclap rolls; chorus snaps into a quirky chant with gang doubles and playful call-and-response. Female vocals stay conversational and close-mic, with little spoken asides, breathy ad-libs, and a few funny pitch bends. Ear candy: whistle pops before the drop, a tiny reverse swell into the hook, and glove-squeak percussion fills. Clean, minimal, bright, and memorably offbeat., female vocals, pop, electro",
+          "prompt": "[Verse 1]\\n体育館の床\\nちょっとだけつるつる\\nわたしのサーブは\\n今日も空を読む\\n\\n白いラインの上\\nみんなで足並み\\nひとつ落としても\\n笑えばまだ勝ち\\n\\n[Pre-Chorus]\\nねえ、待って\\n今の見た？\\nネットの向こう\\n変な顔してる\\n\\nでも大丈夫\\n目と目で合図\\n右、左、上\\nせーので行くよ\\n\\n[Chorus]\\nソフトバレー最高\\nソフトバレー最高\\n変なミスも\\nぜんぶで名場面\\nソフトバレー最高\\nソフトバレー最高\\nわたしたち\\nまだ伸びしろだらけ\\n\\n[Verse 2]\\n給水ボトル\\nなぜか遠い席\\nひとくち飲んで\\nまた笑い合う\\n\\n背の高い子も\\n小柄な子も\\n同じひとつの\\nボールを追いかける\\n\\n「今のナイス」\\nその一言で\\n足が軽くなる\\n不思議な午後\\n\\n[Pre-Chorus]\\nねえ、もう一回\\n声をそろえて\\n落とさないように\\n空気をつかむ\\n\\nまるで夢が\\nふくらむみたい\\nちぐはぐな手が\\nぴたり合うよ\\n\\n[Chorus]\\nソフトバレー最高\\nソフトバレー最高\\n変なミスも\\nぜんぶで名場面\\nソフトバレー最高\\nソフトバレー最高\\nわたしたち\\nまだ伸びしろだらけ\\n\\n[Bridge]\\n転んだっていい\\n砂の星みたい\\n体育館の中で\\nきらっと光る\\n\\nひとりじゃないって\\nちょっと照れるね\\nでも今なら言える\\n「たのしい、ほんと」\\n\\n[Final Chorus]\\nソフトバレー最高\\nソフトバレー最高\\n息ぴったりで\\n世界が回る\\nソフトバレー最高\\nソフトバレー最高\\nわたしたち\\nまだ伸びしろだらけ\\n\\nソフトバレー最高\\nソフトバレー最高\\n今日のわたし\\nちょっと好きかもね",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Alternative Japanese pop,\\nelectro dance beat,\\nfemale vocals with conversational delivery,\\nminimalistic production,\\nfunny storytelling,\\nunexpected metaphors,\\nsport and teamwork themes,\\nenergetic but not overly serious,\\nquirky and memorable chorus",
+          "type": "gen",
+          "duration": 198.64,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:22:43.368Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "electropop, Japanese pop (J-pop), electro dance, quirky offbeat pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 12,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー大作戦",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "80e9ef9f-07b4-4377-ab2d-dba81c54748c",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/80e9ef9f-07b4-4377-ab2d-dba81c54748c.mp3",
+        "image_url": "image/image_80e9ef9f-07b4-4377-ab2d-dba81c54748c.jpeg",
+        "image_large_url": "image_large/image_large_80e9ef9f-07b4-4377-ab2d-dba81c54748c.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Alternative Japanese pop with an electro dance beat, mid-tempo and bouncy; verse rides on sparse kick, claps, and rubbery synth plucks; pre-chorus lifts with filtered arpeggios and handclap rolls; chorus snaps into a quirky chant with gang doubles and playful call-and-response. Female vocals stay conversational and close-mic, with little spoken asides, breathy ad-libs, and a few funny pitch bends. Ear candy: whistle pops before the drop, a tiny reverse swell into the hook, and glove-squeak percussion fills. Clean, minimal, bright, and memorably offbeat., female vocals, pop, electro",
+          "prompt": "[Verse 1]\\n体育館の床\\nちょっとだけつるつる\\nわたしのサーブは\\n今日も空を読む\\n\\n白いラインの上\\nみんなで足並み\\nひとつ落としても\\n笑えばまだ勝ち\\n\\n[Pre-Chorus]\\nねえ、待って\\n今の見た？\\nネットの向こう\\n変な顔してる\\n\\nでも大丈夫\\n目と目で合図\\n右、左、上\\nせーので行くよ\\n\\n[Chorus]\\nソフトバレー最高\\nソフトバレー最高\\n変なミスも\\nぜんぶで名場面\\nソフトバレー最高\\nソフトバレー最高\\nわたしたち\\nまだ伸びしろだらけ\\n\\n[Verse 2]\\n給水ボトル\\nなぜか遠い席\\nひとくち飲んで\\nまた笑い合う\\n\\n背の高い子も\\n小柄な子も\\n同じひとつの\\nボールを追いかける\\n\\n「今のナイス」\\nその一言で\\n足が軽くなる\\n不思議な午後\\n\\n[Pre-Chorus]\\nねえ、もう一回\\n声をそろえて\\n落とさないように\\n空気をつかむ\\n\\nまるで夢が\\nふくらむみたい\\nちぐはぐな手が\\nぴたり合うよ\\n\\n[Chorus]\\nソフトバレー最高\\nソフトバレー最高\\n変なミスも\\nぜんぶで名場面\\nソフトバレー最高\\nソフトバレー最高\\nわたしたち\\nまだ伸びしろだらけ\\n\\n[Bridge]\\n転んだっていい\\n砂の星みたい\\n体育館の中で\\nきらっと光る\\n\\nひとりじゃないって\\nちょっと照れるね\\nでも今なら言える\\n「たのしい、ほんと」\\n\\n[Final Chorus]\\nソフトバレー最高\\nソフトバレー最高\\n息ぴったりで\\n世界が回る\\nソフトバレー最高\\nソフトバレー最高\\nわたしたち\\nまだ伸びしろだらけ\\n\\nソフトバレー最高\\nソフトバレー最高\\n今日のわたし\\nちょっと好きかもね",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Alternative Japanese pop,\\nelectro dance beat,\\nfemale vocals with conversational delivery,\\nminimalistic production,\\nfunny storytelling,\\nunexpected metaphors,\\nsport and teamwork themes,\\nenergetic but not overly serious,\\nquirky and memorable chorus",
+          "type": "gen",
+          "duration": 166.04,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:22:43.368Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "electropop, Japanese pop (J-pop), electro dance, quirky offbeat pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 13,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー日和",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "88fd8b0a-263b-4f94-8c9f-0d77809fca41",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/88fd8b0a-263b-4f94-8c9f-0d77809fca41.mp3",
+        "image_url": "image/image_88fd8b0a-263b-4f94-8c9f-0d77809fca41.jpeg",
+        "image_large_url": "image_large/image_large_88fd8b0a-263b-4f94-8c9f-0d77809fca41.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese electro pop with quirky female vocals, minimal electronic beats, bouncy syncopated rhythm, and playful spoken-word hooks; verse rides sparse drum clicks, rubbery bass, and tiny synth blips, pre-chorus adds rising arpeggios and handclap snaps, chorus opens with bright chord stabs and chant doubles. Filter sweeps, sparkly risers, and a goofy whistle fill transitions. Bright, colorful, modern, and festival-ready., beats, minimal, female vocals, electro, pop, electronic, playful, bright",
+          "prompt": "[Verse 1]\\n体育館の床 きゅっと鳴る\\n白い線を つま先でなぞる\\nサーブの前に 目が合って\\nなんか笑って もう始まる\\n\\n[Verse 2]\\nボールはふわり 迷子みたい\\nあっちこっちで 右往左往\\nナイス！って声が 先に飛ぶ\\n点より先に 気分が上がる\\n\\n[Pre-Chorus]\\nせーの ほら\\n肩の力 抜いて\\nせーの ほら\\n空気ごと 跳ねて\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n楽しい ソフトバレー大会\\n転んでも へっちゃら\\n(へっちゃら)\\n笑ったら もう勝ちだ\\n\\n[Verse 3]\\nネットの向こう 手を振ってる\\n敵だっけ もう友だっけ\\n足あとひとつ 増えるたび\\n会場じゅうが ぱっと色づく\\n\\n[Pre-Chorus]\\nせーの ほら\\n声を合わせて\\nせーの ほら\\nミスも味方で\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n楽しい ソフトバレー大会\\n転んでも へっちゃら\\n(へっちゃら)\\n笑ったら もう勝ちだ\\n\\n[Bridge]\\n変なフォームで 飛んだ日も\\n変なリアクションで ほどける\\n拍手ひとつで 風が変わる\\n今日の主役は みんなだよ\\n\\n[Final Chorus]\\n楽しいソフトバレー大会\\n楽しい ソフトバレー大会\\n転んでも へっちゃら\\n(へっちゃら)\\n笑ったら もう勝ちだ\\n楽しいソフトバレー大会\\n(楽しい)\\n最後まで ぜんぶ楽しい",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Playful Japanese electro pop,\\nquirky female vocals,\\nminimal electronic beats,\\ncatchy spoken-word hooks,\\nmodern synth sounds,\\nunexpected melodic twists,\\nfun and humorous atmosphere,\\ndanceable rhythm,\\nfestival energy,\\nslightly surreal lyrics,\\nbright and colorful",
+          "type": "gen",
+          "duration": 161.08,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:22:24.657Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "electro pop, electronic, playful pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 14,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー日和",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "3bc71a4d-f5b4-4002-ac8d-368a5a67f858",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/3bc71a4d-f5b4-4002-ac8d-368a5a67f858.mp3",
+        "image_url": "image/image_3bc71a4d-f5b4-4002-ac8d-368a5a67f858.jpeg",
+        "image_large_url": "image_large/image_large_3bc71a4d-f5b4-4002-ac8d-368a5a67f858.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese electro pop with quirky female vocals, minimal electronic beats, bouncy syncopated rhythm, and playful spoken-word hooks; verse rides sparse drum clicks, rubbery bass, and tiny synth blips, pre-chorus adds rising arpeggios and handclap snaps, chorus opens with bright chord stabs and chant doubles. Filter sweeps, sparkly risers, and a goofy whistle fill transitions. Bright, colorful, modern, and festival-ready., beats, minimal, female vocals, electro, pop, electronic, playful, bright",
+          "prompt": "[Verse 1]\\n体育館の床 きゅっと鳴る\\n白い線を つま先でなぞる\\nサーブの前に 目が合って\\nなんか笑って もう始まる\\n\\n[Verse 2]\\nボールはふわり 迷子みたい\\nあっちこっちで 右往左往\\nナイス！って声が 先に飛ぶ\\n点より先に 気分が上がる\\n\\n[Pre-Chorus]\\nせーの ほら\\n肩の力 抜いて\\nせーの ほら\\n空気ごと 跳ねて\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n楽しい ソフトバレー大会\\n転んでも へっちゃら\\n(へっちゃら)\\n笑ったら もう勝ちだ\\n\\n[Verse 3]\\nネットの向こう 手を振ってる\\n敵だっけ もう友だっけ\\n足あとひとつ 増えるたび\\n会場じゅうが ぱっと色づく\\n\\n[Pre-Chorus]\\nせーの ほら\\n声を合わせて\\nせーの ほら\\nミスも味方で\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n楽しい ソフトバレー大会\\n転んでも へっちゃら\\n(へっちゃら)\\n笑ったら もう勝ちだ\\n\\n[Bridge]\\n変なフォームで 飛んだ日も\\n変なリアクションで ほどける\\n拍手ひとつで 風が変わる\\n今日の主役は みんなだよ\\n\\n[Final Chorus]\\n楽しいソフトバレー大会\\n楽しい ソフトバレー大会\\n転んでも へっちゃら\\n(へっちゃら)\\n笑ったら もう勝ちだ\\n楽しいソフトバレー大会\\n(楽しい)\\n最後まで ぜんぶ楽しい",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Playful Japanese electro pop,\\nquirky female vocals,\\nminimal electronic beats,\\ncatchy spoken-word hooks,\\nmodern synth sounds,\\nunexpected melodic twists,\\nfun and humorous atmosphere,\\ndanceable rhythm,\\nfestival energy,\\nslightly surreal lyrics,\\nbright and colorful",
+          "type": "gen",
+          "duration": 151.24,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:22:24.657Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "electro pop, electronic, playful pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 15,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "楽しいソフトバレー大会",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "76145fcf-76c3-4d08-ac07-fc6a284ae9af",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/76145fcf-76c3-4d08-ac07-fc6a284ae9af.mp3",
+        "image_url": "image/image_76145fcf-76c3-4d08-ac07-fc6a284ae9af.jpeg",
+        "image_large_url": "image_large/image_large_76145fcf-76c3-4d08-ac07-fc6a284ae9af.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese pop ballad with a warm mid-tempo pulse and gentle piano-to-band lift; verse starts intimate with acoustic piano, brushed drums, and soft bass, pre-chorus opens with rising strings and handclap builds, chorus blooms into layered synths, full drums, and bright harmony stacks. Lead vocal stays close-mic and tender in verses, then doubles and group shouts on the hook. Add bell chimes between lines, reverse swells into each chorus, and a final key-change lift. Mix is glossy, emotional, and feel-good., pop, feel-good, ballad, warm, uplifting, inspirational, emotional",
+          "prompt": "[Verse 1]\\n朝の体育館\\n少しだけ緊張\\nでも隣で笑う\\n君がいるから\\n\\n白いラインの先\\nそっと踏み出して\\n手と手が合えば\\n不安も軽くなる\\n\\n[Pre-Chorus]\\nねえ、見ていて\\nここまで来たよ\\n転んだ日も\\n涙の日も\\n\\n今は胸を張って\\n声を重ねよう\\n一人じゃないって\\nちゃんとわかるから\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n手を伸ばして\\n楽しいソフトバレー大会\\n心をつないで\\n負けても笑える\\nこのチームなら\\n楽しいソフトバレー大会\\nずっとこのまま\\n\\n[Verse 2]\\nうまくいかない日も\\nあったけれど\\n「大丈夫だよ」って\\n背中を押してくれた\\n\\n汗で重いシャツ\\n息が弾んでも\\n最後まで飛べる\\nその気がしてる\\n\\n[Pre-Chorus]\\nねえ、聞こえる\\nひとつの拍手\\n名前を呼ぶ声\\nまぶしいほど\\n\\n小さなミスさえ\\n力に変えて\\n明日へ続く\\n道になるから\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n手を伸ばして\\n楽しいソフトバレー大会\\n心をつないで\\n負けても笑える\\nこのチームなら\\n楽しいソフトバレー大会\\nずっとこのまま\\n\\n[Bridge]\\n一緒に過ごした\\nこの時間が\\n何より強い\\n答えだった\\n\\n勝ち負けよりも\\n大切なもの\\nここに集まる\\nみんなの笑顔\\n\\n[Final Chorus]\\n楽しいソフトバレー大会\\n手を伸ばして\\n楽しいソフトバレー大会\\n未来へ飛ばせ\\n悔しさも希望も\\n全部抱いて\\n楽しいソフトバレー大会\\nまた会えるから\\n\\n[Outro]\\nありがとうを\\n何度でも言うよ\\nこの輪の中で\\nまた始めよう",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Inspirational Japanese pop ballad,\\nstarts emotional and warm,\\nbuilds into a powerful chorus,\\ncelebrating friendship,\\nteamwork,\\neffort,\\nand community,\\nuplifting ending\\nfriendly competition,\\ncatchy chorus,\\nfeel-good atmosphere",
+          "type": "gen",
+          "duration": 259.68,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:20:53.940Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "pop, ballad, uplifting, emotional",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 16,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "楽しいソフトバレー大会",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "d4cfea73-4317-43f6-ba21-821ca5e819a2",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/d4cfea73-4317-43f6-ba21-821ca5e819a2.mp3",
+        "image_url": "image/image_d4cfea73-4317-43f6-ba21-821ca5e819a2.jpeg",
+        "image_large_url": "image_large/image_large_d4cfea73-4317-43f6-ba21-821ca5e819a2.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese pop ballad with a warm mid-tempo pulse and gentle piano-to-band lift; verse starts intimate with acoustic piano, brushed drums, and soft bass, pre-chorus opens with rising strings and handclap builds, chorus blooms into layered synths, full drums, and bright harmony stacks. Lead vocal stays close-mic and tender in verses, then doubles and group shouts on the hook. Add bell chimes between lines, reverse swells into each chorus, and a final key-change lift. Mix is glossy, emotional, and feel-good., pop, feel-good, ballad, warm, uplifting, inspirational, emotional",
+          "prompt": "[Verse 1]\\n朝の体育館\\n少しだけ緊張\\nでも隣で笑う\\n君がいるから\\n\\n白いラインの先\\nそっと踏み出して\\n手と手が合えば\\n不安も軽くなる\\n\\n[Pre-Chorus]\\nねえ、見ていて\\nここまで来たよ\\n転んだ日も\\n涙の日も\\n\\n今は胸を張って\\n声を重ねよう\\n一人じゃないって\\nちゃんとわかるから\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n手を伸ばして\\n楽しいソフトバレー大会\\n心をつないで\\n負けても笑える\\nこのチームなら\\n楽しいソフトバレー大会\\nずっとこのまま\\n\\n[Verse 2]\\nうまくいかない日も\\nあったけれど\\n「大丈夫だよ」って\\n背中を押してくれた\\n\\n汗で重いシャツ\\n息が弾んでも\\n最後まで飛べる\\nその気がしてる\\n\\n[Pre-Chorus]\\nねえ、聞こえる\\nひとつの拍手\\n名前を呼ぶ声\\nまぶしいほど\\n\\n小さなミスさえ\\n力に変えて\\n明日へ続く\\n道になるから\\n\\n[Chorus]\\n楽しいソフトバレー大会\\n手を伸ばして\\n楽しいソフトバレー大会\\n心をつないで\\n負けても笑える\\nこのチームなら\\n楽しいソフトバレー大会\\nずっとこのまま\\n\\n[Bridge]\\n一緒に過ごした\\nこの時間が\\n何より強い\\n答えだった\\n\\n勝ち負けよりも\\n大切なもの\\nここに集まる\\nみんなの笑顔\\n\\n[Final Chorus]\\n楽しいソフトバレー大会\\n手を伸ばして\\n楽しいソフトバレー大会\\n未来へ飛ばせ\\n悔しさも希望も\\n全部抱いて\\n楽しいソフトバレー大会\\nまた会えるから\\n\\n[Outro]\\nありがとうを\\n何度でも言うよ\\nこの輪の中で\\nまた始めよう",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Inspirational Japanese pop ballad,\\nstarts emotional and warm,\\nbuilds into a powerful chorus,\\ncelebrating friendship,\\nteamwork,\\neffort,\\nand community,\\nuplifting ending\\nfriendly competition,\\ncatchy chorus,\\nfeel-good atmosphere",
+          "type": "gen",
+          "duration": 258,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:20:53.940Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "pop, ballad, uplifting, emotional",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 17,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレーの午後",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "707d734d-c2ac-43e0-bc8f-475db8a626f3",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/707d734d-c2ac-43e0-bc8f-475db8a626f3.mp3",
+        "image_url": "image/image_707d734d-c2ac-43e0-bc8f-475db8a626f3.jpeg",
+        "image_large_url": "image_large/image_large_707d734d-c2ac-43e0-bc8f-475db8a626f3.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese city pop with a breezy mid-tempo groove, syncopated funk bass, crisp electric guitar chops, bright brass hits, and glossy retro synth washes; verse rides a light drum pattern and playful bassline, pre-chorus lifts with filtered keys and handclaps, chorus opens wide with stacked harmonies and brass punches. Lead vocal stays close-mic and airy with doubled hooks, handclap gang vocals, tape-stop turns, and shimmering synth fills. Bright, polished, sunlit mix., bright, feel-good, funk, japanese city pop",
+          "prompt": "[Verse 1]\\n朝の体育館\\n開いたドアの向こう\\n白いラインが\\nきらりと伸びてる\\n\\n揃いの靴音\\nはしゃぐ声が跳ねる\\n名前を呼ぶたび\\n胸が少し鳴る\\n\\n[Pre-Chorus]\\nまだ勝ち負けより\\n大事なものがある\\n手を伸ばしたら\\nすぐそこにある\\n\\n[Chorus]\\nソフトバレー\\nソフトバレー\\n笑ってつなごう\\nソフトバレー\\nソフトバレー\\n今日は最高\\n\\nソフトバレー\\nソフトバレー\\n心が弾む\\nソフトバレー\\nソフトバレー\\n負けてもいいよ\\n\\n[Verse 2]\\nサーブが飛んでく\\n少しだけ曲がって\\n「ナイス」の一声で\\n空気がほどける\\n\\n床に落ちた汗も\\nまぶしい勲章みたい\\n転んでもすぐに\\nまた立てばいい\\n\\n[Pre-Chorus]\\nあと一歩だけ\\nもう少しだけ\\nその手の先で\\n世界が変わる\\n\\n[Chorus]\\nソフトバレー\\nソフトバレー\\n笑ってつなごう\\nソフトバレー\\nソフトバレー\\n今日は最高\\n\\nソフトバレー\\nソフトバレー\\n心が弾む\\nソフトバレー\\nソフトバレー\\n負けてもいいよ\\n\\n[Bridge]\\n夕方の風が\\n窓から入って\\n知らないふりした\\n悔しさをさらう\\n\\nそれでも残るのは\\n君の笑った顔\\nまた来年も\\nここで会おう\\n\\n[Final Chorus]\\nソフトバレー\\nソフトバレー\\n笑ってつなごう\\nソフトバレー\\nソフトバレー\\n今日は最高\\n\\nソフトバレー\\nソフトバレー\\n手と手で歌う\\nソフトバレー\\nソフトバレー\\nまたやろうよ",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Japanese city pop,\\nfunk bass,\\nbright brass,\\nretro synthesizers,\\nsummer sports event,\\nfriendly competition,\\ncatchy chorus,\\nfeel-good atmosphere",
+          "type": "gen",
+          "duration": 222.12,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:20:25.928Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "japanese city pop, funk, bright feel-good",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 18,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレーの午後",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "1b4c81b4-79c8-489c-801a-64936e1c89ed",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/1b4c81b4-79c8-489c-801a-64936e1c89ed.mp3",
+        "image_url": "image/image_1b4c81b4-79c8-489c-801a-64936e1c89ed.jpeg",
+        "image_large_url": "image_large/image_large_1b4c81b4-79c8-489c-801a-64936e1c89ed.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese city pop with a breezy mid-tempo groove, syncopated funk bass, crisp electric guitar chops, bright brass hits, and glossy retro synth washes; verse rides a light drum pattern and playful bassline, pre-chorus lifts with filtered keys and handclaps, chorus opens wide with stacked harmonies and brass punches. Lead vocal stays close-mic and airy with doubled hooks, handclap gang vocals, tape-stop turns, and shimmering synth fills. Bright, polished, sunlit mix., bright, feel-good, funk, japanese city pop",
+          "prompt": "[Verse 1]\\n朝の体育館\\n開いたドアの向こう\\n白いラインが\\nきらりと伸びてる\\n\\n揃いの靴音\\nはしゃぐ声が跳ねる\\n名前を呼ぶたび\\n胸が少し鳴る\\n\\n[Pre-Chorus]\\nまだ勝ち負けより\\n大事なものがある\\n手を伸ばしたら\\nすぐそこにある\\n\\n[Chorus]\\nソフトバレー\\nソフトバレー\\n笑ってつなごう\\nソフトバレー\\nソフトバレー\\n今日は最高\\n\\nソフトバレー\\nソフトバレー\\n心が弾む\\nソフトバレー\\nソフトバレー\\n負けてもいいよ\\n\\n[Verse 2]\\nサーブが飛んでく\\n少しだけ曲がって\\n「ナイス」の一声で\\n空気がほどける\\n\\n床に落ちた汗も\\nまぶしい勲章みたい\\n転んでもすぐに\\nまた立てばいい\\n\\n[Pre-Chorus]\\nあと一歩だけ\\nもう少しだけ\\nその手の先で\\n世界が変わる\\n\\n[Chorus]\\nソフトバレー\\nソフトバレー\\n笑ってつなごう\\nソフトバレー\\nソフトバレー\\n今日は最高\\n\\nソフトバレー\\nソフトバレー\\n心が弾む\\nソフトバレー\\nソフトバレー\\n負けてもいいよ\\n\\n[Bridge]\\n夕方の風が\\n窓から入って\\n知らないふりした\\n悔しさをさらう\\n\\nそれでも残るのは\\n君の笑った顔\\nまた来年も\\nここで会おう\\n\\n[Final Chorus]\\nソフトバレー\\nソフトバレー\\n笑ってつなごう\\nソフトバレー\\nソフトバレー\\n今日は最高\\n\\nソフトバレー\\nソフトバレー\\n手と手で歌う\\nソフトバレー\\nソフトバレー\\nまたやろうよ",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Japanese city pop,\\nfunk bass,\\nbright brass,\\nretro synthesizers,\\nsummer sports event,\\nfriendly competition,\\ncatchy chorus,\\nfeel-good atmosphere",
+          "type": "gen",
+          "duration": 228.84,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:20:25.928Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "japanese city pop, funk, bright feel-good",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 19,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "白いボール",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "6b384ccd-b14f-450d-82e1-c070e7d04228",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/6b384ccd-b14f-450d-82e1-c070e7d04228.mp3",
+        "image_url": "image/image_6b384ccd-b14f-450d-82e1-c070e7d04228.jpeg",
+        "image_large_url": "image_large/image_large_6b384ccd-b14f-450d-82e1-c070e7d04228.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Energetic J-Pop with brisk four-on-the-floor drums, bright guitar stabs, clapping rhythms, and buoyant synth bass; verse rides tight handclaps and lifted piano accents, pre-chorus strips to snare taps and rising pads, chorus hits with gang shouts, stacked male doubles, and a chantable hook. Add whistle pops, crowd claps, and a short riser into each drop. Crisp, glossy, punchy corporate-sports mix., male vocals, j-pop",
+          "prompt": "[Intro]\\nさあ行こう\\n白いボール\\nひとつで笑える\\n今日が始まる\\n\\n[Verse 1]\\n朝の体育館\\n床がきらり\\n靴ひも結んで\\n肩をならす\\nいつもの仲間\\n目が合えば\\nもう言葉はいらない\\nいけるよね\\n\\n[Pre-Chorus]\\n手を高く\\n声をもっと\\nきらめく汗が\\n合図になる\\n負けてもいい\\nでも下は向かない\\nその一球で\\n空気が変わる\\n\\n[Chorus]\\n楽しいソフトバレー\\nほら、飛んでけ\\n楽しいソフトバレー\\n今、決めてけ\\n白いボール\\nつないでいこう\\nみんなの笑顔\\nひとつになれ\\n\\n[Verse 2]\\nネットの向こう\\n待ってる目\\n強くてもやさしく\\n返していく\\nナイスって叫んで\\n次の人へ\\nミスさえ今日の\\n拍手に変えよう\\n\\n[Pre-Chorus]\\nあと少し\\nもう少し\\n息がそろえば\\n届く場所\\n転んでも\\nまた立てる\\nそのままの君で\\n飛びこめる\\n\\n[Chorus]\\n楽しいソフトバレー\\nほら、飛んでけ\\n楽しいソフトバレー\\n今、決めてけ\\n白いボール\\nつないでいこう\\nみんなの笑顔\\nひとつになれ\\n\\n[Bridge]\\n悔しい顔も\\n本気のしるし\\n最後のラリーで\\n全部わかる\\n手を伸ばして\\n名前を呼んで\\nこの一瞬を\\n逃さないで\\n\\n[Final Chorus]\\n楽しいソフトバレー\\nさあ、飛んでけ\\n楽しいソフトバレー\\nもっと決めてけ\\n白いボール\\nつないでいこう\\n今日の景色を\\n忘れないで\\n\\n楽しいソフトバレー\\nほら、飛んでけ\\n楽しいソフトバレー\\n今、決めてけ\\n白いボール\\nつないでいこう\\nみんなの笑顔\\nひとつになれ",
+          "gpt_description_prompt": "楽しいソフトバレー大会,male vocals, Energetic J-Pop, corporate sports festival anthem",
+          "type": "gen",
+          "duration": 196.2,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:20:02.673Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, upbeat electronic pop, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 20,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "白いボール",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "1c7fd4b6-0a1d-43be-a893-b49f9137289b",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/1c7fd4b6-0a1d-43be-a893-b49f9137289b.mp3",
+        "image_url": "image/image_1c7fd4b6-0a1d-43be-a893-b49f9137289b.jpeg",
+        "image_large_url": "image_large/image_large_1c7fd4b6-0a1d-43be-a893-b49f9137289b.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Energetic J-Pop with brisk four-on-the-floor drums, bright guitar stabs, clapping rhythms, and buoyant synth bass; verse rides tight handclaps and lifted piano accents, pre-chorus strips to snare taps and rising pads, chorus hits with gang shouts, stacked male doubles, and a chantable hook. Add whistle pops, crowd claps, and a short riser into each drop. Crisp, glossy, punchy corporate-sports mix., male vocals, j-pop",
+          "prompt": "[Intro]\\nさあ行こう\\n白いボール\\nひとつで笑える\\n今日が始まる\\n\\n[Verse 1]\\n朝の体育館\\n床がきらり\\n靴ひも結んで\\n肩をならす\\nいつもの仲間\\n目が合えば\\nもう言葉はいらない\\nいけるよね\\n\\n[Pre-Chorus]\\n手を高く\\n声をもっと\\nきらめく汗が\\n合図になる\\n負けてもいい\\nでも下は向かない\\nその一球で\\n空気が変わる\\n\\n[Chorus]\\n楽しいソフトバレー\\nほら、飛んでけ\\n楽しいソフトバレー\\n今、決めてけ\\n白いボール\\nつないでいこう\\nみんなの笑顔\\nひとつになれ\\n\\n[Verse 2]\\nネットの向こう\\n待ってる目\\n強くてもやさしく\\n返していく\\nナイスって叫んで\\n次の人へ\\nミスさえ今日の\\n拍手に変えよう\\n\\n[Pre-Chorus]\\nあと少し\\nもう少し\\n息がそろえば\\n届く場所\\n転んでも\\nまた立てる\\nそのままの君で\\n飛びこめる\\n\\n[Chorus]\\n楽しいソフトバレー\\nほら、飛んでけ\\n楽しいソフトバレー\\n今、決めてけ\\n白いボール\\nつないでいこう\\nみんなの笑顔\\nひとつになれ\\n\\n[Bridge]\\n悔しい顔も\\n本気のしるし\\n最後のラリーで\\n全部わかる\\n手を伸ばして\\n名前を呼んで\\nこの一瞬を\\n逃さないで\\n\\n[Final Chorus]\\n楽しいソフトバレー\\nさあ、飛んでけ\\n楽しいソフトバレー\\nもっと決めてけ\\n白いボール\\nつないでいこう\\n今日の景色を\\n忘れないで\\n\\n楽しいソフトバレー\\nほら、飛んでけ\\n楽しいソフトバレー\\n今、決めてけ\\n白いボール\\nつないでいこう\\nみんなの笑顔\\nひとつになれ",
+          "gpt_description_prompt": "楽しいソフトバレー大会,male vocals, Energetic J-Pop, corporate sports festival anthem",
+          "type": "gen",
+          "duration": 196.92,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:20:02.673Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, upbeat electronic pop, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 21,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー日和",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "b9103687-c5f5-4724-ba8c-3e56227c8161",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/b9103687-c5f5-4724-ba8c-3e56227c8161.mp3",
+        "image_url": "image/image_b9103687-c5f5-4724-ba8c-3e56227c8161.jpeg",
+        "image_large_url": "image_large/image_large_b9103687-c5f5-4724-ba8c-3e56227c8161.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese anime opening with bright upbeat pop-rock, driving four-on-the-floor drums and sparkling guitar riffs; verse stays playful and light with tight rhythmic phrasing, pre-chorus lifts into stacked harmonies and a rising synth run, chorus bursts wide with gang vocals and handclaps. Lead vocal is youthful and close-mic, with doubles on key lines, chanty backing shouts on the hook, and quick vocal ad-libs. Ear candy includes whistle-like synth pops, a brief clap break before each chorus, and a glossy final lift. Mix is bright, punchy, and energetic, anime",
+          "prompt": "[Intro]\\nふわり　今日の空\\nまぶしい　コートの上\\n\\n[Verse 1]\\n朝の体育館\\nボールがはずむ\\n笑い声ひとつ\\n肩をならしてる\\n\\nユニフォームの袖\\n少しだけ長くて\\nぎこちないまま\\nでも楽しいよ\\n\\n[Pre-Chorus]\\nねえ　目を合わせて\\nせーので行こう\\nつまずいても\\nまだ終わらない\\n\\n[Chorus]\\nソフトバレー日和\\n飛べる気がするよ\\nソフトバレー日和\\n手のひらでつなぐ\\nソフトバレー日和\\nほら　もっと近く\\nソフトバレー日和\\n今を楽しもう\\n\\n[Verse 2]\\n白いライン越え\\n風がすり抜ける\\nオレンジの球が\\n空に描く弧\\n\\nミスしても笑う\\nそれでいいんだね\\n次の一球へ\\n心が走る\\n\\n[Pre-Chorus]\\nねえ　あきらめないで\\nまだ追いつける\\n声を重ねて\\nひとつになろう\\n\\n[Chorus]\\nソフトバレー日和\\n飛べる気がするよ\\nソフトバレー日和\\n手のひらでつなぐ\\nソフトバレー日和\\nほら　もっと近く\\nソフトバレー日和\\n今を楽しもう\\n\\n[Bridge]\\n汗で光る頬\\n悔しさも味方\\n最後の一球に\\n願いをこめて\\n\\n[Final Chorus]\\nソフトバレー日和\\n飛べる気がするよ\\nソフトバレー日和\\n手のひらでつなぐ\\nソフトバレー日和\\nほら　もっと近く\\nソフトバレー日和\\nこの瞬間が好き",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Japanese anime",
+          "type": "gen",
+          "duration": 184.8,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:17:55.693Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "pop-rock, anime song, upbeat J-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 22,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー日和",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "8e2787d7-105f-4722-bf18-f3cfa9bb10e5",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/8e2787d7-105f-4722-bf18-f3cfa9bb10e5.mp3",
+        "image_url": "image/image_8e2787d7-105f-4722-bf18-f3cfa9bb10e5.jpeg",
+        "image_large_url": "image_large/image_large_8e2787d7-105f-4722-bf18-f3cfa9bb10e5.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "Japanese anime opening with bright upbeat pop-rock, driving four-on-the-floor drums and sparkling guitar riffs; verse stays playful and light with tight rhythmic phrasing, pre-chorus lifts into stacked harmonies and a rising synth run, chorus bursts wide with gang vocals and handclaps. Lead vocal is youthful and close-mic, with doubles on key lines, chanty backing shouts on the hook, and quick vocal ad-libs. Ear candy includes whistle-like synth pops, a brief clap break before each chorus, and a glossy final lift. Mix is bright, punchy, and energetic, anime",
+          "prompt": "[Intro]\\nふわり　今日の空\\nまぶしい　コートの上\\n\\n[Verse 1]\\n朝の体育館\\nボールがはずむ\\n笑い声ひとつ\\n肩をならしてる\\n\\nユニフォームの袖\\n少しだけ長くて\\nぎこちないまま\\nでも楽しいよ\\n\\n[Pre-Chorus]\\nねえ　目を合わせて\\nせーので行こう\\nつまずいても\\nまだ終わらない\\n\\n[Chorus]\\nソフトバレー日和\\n飛べる気がするよ\\nソフトバレー日和\\n手のひらでつなぐ\\nソフトバレー日和\\nほら　もっと近く\\nソフトバレー日和\\n今を楽しもう\\n\\n[Verse 2]\\n白いライン越え\\n風がすり抜ける\\nオレンジの球が\\n空に描く弧\\n\\nミスしても笑う\\nそれでいいんだね\\n次の一球へ\\n心が走る\\n\\n[Pre-Chorus]\\nねえ　あきらめないで\\nまだ追いつける\\n声を重ねて\\nひとつになろう\\n\\n[Chorus]\\nソフトバレー日和\\n飛べる気がするよ\\nソフトバレー日和\\n手のひらでつなぐ\\nソフトバレー日和\\nほら　もっと近く\\nソフトバレー日和\\n今を楽しもう\\n\\n[Bridge]\\n汗で光る頬\\n悔しさも味方\\n最後の一球に\\n願いをこめて\\n\\n[Final Chorus]\\nソフトバレー日和\\n飛べる気がするよ\\nソフトバレー日和\\n手のひらでつなぐ\\nソフトバレー日和\\nほら　もっと近く\\nソフトバレー日和\\nこの瞬間が好き",
+          "gpt_description_prompt": "楽しいソフトバレー大会,Japanese anime",
+          "type": "gen",
+          "duration": 194.76,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:17:55.693Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "pop-rock, anime song, upbeat J-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 23,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ふわっとサーブ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "6390f370-0f47-433c-925f-2db8fa562e36",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/6390f370-0f47-433c-925f-2db8fa562e36.mp3",
+        "image_url": "image/image_6390f370-0f47-433c-925f-2db8fa562e36.jpeg",
+        "image_large_url": "image_large/image_large_6390f370-0f47-433c-925f-2db8fa562e36.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "90s J-pop, bright mid-tempo groove with crunchy drum machine, slap bass, clean muted guitar chops, and glittering synth bells; verse rides playful pocket with small rhythmic lifts, pre-chorus opens into rising harmony stacks, chorus lands on a chantable group hook with handclaps and unison doubles; bridge drops to a tender half-time breakdown before the final chorus returns bigger. Lead vocal is close and sweet with airy doubles, stacked backing vocals on the hook, short delay throws on the last word of each chorus, with a sparkling mix that feels nostalgic and sunlit., j-pop",
+          "prompt": "[Verse 1]\\n体育館の床が\\nきらっと光ってる\\n白いラインの上で\\nみんな少しソワソワ\\n\\n番号つけた背中\\n笑って並んでる\\nミスしてもいいよね\\n今日は楽しい大会\\n\\n[Pre-Chorus]\\nねえ ほら見て\\n手を上げて\\nひとつ呼吸を合わせたら\\n心まで跳ねる\\n\\n[Chorus]\\nふわっとサーブ ふわっとサーブ\\n笑顔でいこう ふわっとサーブ\\n転んでも大丈夫\\nまた立てばいい\\nふわっとサーブ ふわっとサーブ\\n拍手がほら ふくらむよ\\n今日は勝ち負けより\\nこの瞬間が最高\\n\\n[Verse 2]\\n赤い旗の下で\\n水筒を回してる\\n汗のしずく光って\\n頬がすこし熱い\\n\\n応援の声が\\n名前を呼んでくる\\n知らない人まで今\\n仲間みたいだね\\n\\n[Pre-Chorus]\\nねえ もっと\\n声を出して\\nひとつボールを追いかけたら\\n空まで近い\\n\\n[Chorus]\\nふわっとサーブ ふわっとサーブ\\n笑顔でいこう ふわっとサーブ\\n転んでも大丈夫\\nまた立てばいい\\nふわっとサーブ ふわっとサーブ\\n拍手がほら ふくらむよ\\n今日は勝ち負けより\\nこの瞬間が最高\\n\\n[Bridge]\\n最後の一本\\n息をのんで\\n手と手がぱっと重なる\\nそれだけで強くなる\\n\\n[Final Chorus]\\nふわっとサーブ ふわっとサーブ\\n笑顔でいこう ふわっとサーブ\\n転んでも大丈夫\\nまた立てばいい\\nふわっとサーブ ふわっとサーブ\\nみんなでほら つながるよ\\n今日は勝ち負けより\\nこの瞬間が最高",
+          "gpt_description_prompt": "楽しいソフトバレー大会,90's j-pop",
+          "type": "gen",
+          "duration": 198.68,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:17:23.732Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "j-pop, 90s J-pop, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 24,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ふわっとサーブ",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "67d806f0-e808-4688-a61b-c1c756289d31",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/67d806f0-e808-4688-a61b-c1c756289d31.mp3",
+        "image_url": "image/image_67d806f0-e808-4688-a61b-c1c756289d31.jpeg",
+        "image_large_url": "image_large/image_large_67d806f0-e808-4688-a61b-c1c756289d31.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "90s J-pop, bright mid-tempo groove with crunchy drum machine, slap bass, clean muted guitar chops, and glittering synth bells; verse rides playful pocket with small rhythmic lifts, pre-chorus opens into rising harmony stacks, chorus lands on a chantable group hook with handclaps and unison doubles; bridge drops to a tender half-time breakdown before the final chorus returns bigger. Lead vocal is close and sweet with airy doubles, stacked backing vocals on the hook, short delay throws on the last word of each chorus, with a sparkling mix that feels nostalgic and sunlit., j-pop",
+          "prompt": "[Verse 1]\\n体育館の床が\\nきらっと光ってる\\n白いラインの上で\\nみんな少しソワソワ\\n\\n番号つけた背中\\n笑って並んでる\\nミスしてもいいよね\\n今日は楽しい大会\\n\\n[Pre-Chorus]\\nねえ ほら見て\\n手を上げて\\nひとつ呼吸を合わせたら\\n心まで跳ねる\\n\\n[Chorus]\\nふわっとサーブ ふわっとサーブ\\n笑顔でいこう ふわっとサーブ\\n転んでも大丈夫\\nまた立てばいい\\nふわっとサーブ ふわっとサーブ\\n拍手がほら ふくらむよ\\n今日は勝ち負けより\\nこの瞬間が最高\\n\\n[Verse 2]\\n赤い旗の下で\\n水筒を回してる\\n汗のしずく光って\\n頬がすこし熱い\\n\\n応援の声が\\n名前を呼んでくる\\n知らない人まで今\\n仲間みたいだね\\n\\n[Pre-Chorus]\\nねえ もっと\\n声を出して\\nひとつボールを追いかけたら\\n空まで近い\\n\\n[Chorus]\\nふわっとサーブ ふわっとサーブ\\n笑顔でいこう ふわっとサーブ\\n転んでも大丈夫\\nまた立てばいい\\nふわっとサーブ ふわっとサーブ\\n拍手がほら ふくらむよ\\n今日は勝ち負けより\\nこの瞬間が最高\\n\\n[Bridge]\\n最後の一本\\n息をのんで\\n手と手がぱっと重なる\\nそれだけで強くなる\\n\\n[Final Chorus]\\nふわっとサーブ ふわっとサーブ\\n笑顔でいこう ふわっとサーブ\\n転んでも大丈夫\\nまた立てばいい\\nふわっとサーブ ふわっとサーブ\\nみんなでほら つながるよ\\n今日は勝ち負けより\\nこの瞬間が最高",
+          "gpt_description_prompt": "楽しいソフトバレー大会,90's j-pop",
+          "type": "gen",
+          "duration": 199.2,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:17:23.732Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "j-pop, 90s J-pop, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 25,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー日和",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "8e21eb47-d57a-413d-9853-4aa78e02a42c",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/8e21eb47-d57a-413d-9853-4aa78e02a42c.mp3",
+        "image_url": "image/image_8e21eb47-d57a-413d-9853-4aa78e02a42c.jpeg",
+        "image_large_url": "image_large/image_large_8e21eb47-d57a-413d-9853-4aa78e02a42c.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop upbeat with bouncy four-on-the-floor drums, springy bass guitar, claps on the backbeat, and bright guitar chops; verse stays playful and conversational, pre-chorus tightens with rising vocal stacks, chorus opens wide with gang chants and short call-and-response hooks; bridge drops to handclaps and half-time for a quick team-bond moment, then final chorus returns with extra harmony doubles, whistles, and sparkling synth fills. Crisp, colorful, radio-bright mix with close-mic lead vocals and group shouts on the hook.",
+          "prompt": "[Verse 1]\\n体育館の床\\nきしむ朝\\nシューズの音が\\n今日は違う\\n\\n白いネットの向こう\\n笑ってる\\n「いくよ」って合図で\\n胸が跳ねる\\n\\n[Pre-Chorus]\\n手を合わせて\\n目が合えば\\nもう大丈夫\\nほら行こう\\n\\n息をそろえて\\n一歩ずつ\\n勝ち負けよりも\\n楽しもう\\n\\n[Chorus]\\n楽しい\\nソフトバレー大会\\n声をそろえて\\nせーのでジャンプ\\n楽しい\\nソフトバレー大会\\n転んでも笑う\\nそれが最高\\n\\n[Verse 2]\\n赤い顔して\\n追いかける\\nぎりぎりで拾う\\nその一球\\n\\nとなりで「ナイス」\\n飛び交って\\n知らない力が\\nわいてくる\\n\\n[Pre-Chorus]\\nミスしても\\n平気だよ\\n次の一球で\\n取り返そう\\n\\n拍手ひとつで\\n近づいて\\nみんなの笑顔が\\n広がるよ\\n\\n[Chorus]\\n楽しい\\nソフトバレー大会\\n声をそろえて\\nせーのでジャンプ\\n楽しい\\nソフトバレー大会\\n転んでも笑う\\nそれが最高\\n\\n[Bridge]\\n終わったあと\\n息を切らして\\n「またやろう」って\\n自然に出る\\n\\n負けた日だって\\n悔しさごと\\n明日の元気に\\n変わるから\\n\\n[Final Chorus]\\n楽しい\\nソフトバレー大会\\n名前を呼んで\\nせーのでジャンプ\\n楽しい\\nソフトバレー大会\\n手をつないだら\\nもう優勝\\n楽しい\\nソフトバレー大会\\n笑顔のままで\\n帰ろうよ",
+          "gpt_description_prompt": "楽しいソフトバレー大会",
+          "type": "gen",
+          "duration": 174.44,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:15:37.878Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, pop punk, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 26,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ソフトバレー日和",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "is_verified": false,
+        "id": "3123f037-d248-48af-bb75-5e85a27e3e3e",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/3123f037-d248-48af-bb75-5e85a27e3e3e.mp3",
+        "image_url": "image/image_3123f037-d248-48af-bb75-5e85a27e3e3e.jpeg",
+        "image_large_url": "image_large/image_large_3123f037-d248-48af-bb75-5e85a27e3e3e.jpeg",
+        "major_model_version": "v5.5",
+        "model_name": "chirp-fenix",
+        "metadata": {
+          "tags": "J-pop upbeat with bouncy four-on-the-floor drums, springy bass guitar, claps on the backbeat, and bright guitar chops; verse stays playful and conversational, pre-chorus tightens with rising vocal stacks, chorus opens wide with gang chants and short call-and-response hooks; bridge drops to handclaps and half-time for a quick team-bond moment, then final chorus returns with extra harmony doubles, whistles, and sparkling synth fills. Crisp, colorful, radio-bright mix with close-mic lead vocals and group shouts on the hook.",
+          "prompt": "[Verse 1]\\n体育館の床\\nきしむ朝\\nシューズの音が\\n今日は違う\\n\\n白いネットの向こう\\n笑ってる\\n「いくよ」って合図で\\n胸が跳ねる\\n\\n[Pre-Chorus]\\n手を合わせて\\n目が合えば\\nもう大丈夫\\nほら行こう\\n\\n息をそろえて\\n一歩ずつ\\n勝ち負けよりも\\n楽しもう\\n\\n[Chorus]\\n楽しい\\nソフトバレー大会\\n声をそろえて\\nせーのでジャンプ\\n楽しい\\nソフトバレー大会\\n転んでも笑う\\nそれが最高\\n\\n[Verse 2]\\n赤い顔して\\n追いかける\\nぎりぎりで拾う\\nその一球\\n\\nとなりで「ナイス」\\n飛び交って\\n知らない力が\\nわいてくる\\n\\n[Pre-Chorus]\\nミスしても\\n平気だよ\\n次の一球で\\n取り返そう\\n\\n拍手ひとつで\\n近づいて\\nみんなの笑顔が\\n広がるよ\\n\\n[Chorus]\\n楽しい\\nソフトバレー大会\\n声をそろえて\\nせーのでジャンプ\\n楽しい\\nソフトバレー大会\\n転んでも笑う\\nそれが最高\\n\\n[Bridge]\\n終わったあと\\n息を切らして\\n「またやろう」って\\n自然に出る\\n\\n負けた日だって\\n悔しさごと\\n明日の元気に\\n変わるから\\n\\n[Final Chorus]\\n楽しい\\nソフトバレー大会\\n名前を呼んで\\nせーのでジャンプ\\n楽しい\\nソフトバレー大会\\n手をつないだら\\nもう優勝\\n楽しい\\nソフトバレー大会\\n笑顔のままで\\n帰ろうよ",
+          "gpt_description_prompt": "楽しいソフトバレー大会",
+          "type": "gen",
+          "duration": 174.96,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5.5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-06-12T12:15:37.878Z",
+        "is_public": false,
+        "is_persona_root": false,
+        "is_following_creator": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, pop punk, dance-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0,
+        "action_config": {
+          "actions": [
+            {
+              "action_type": "add_to_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "like_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "share_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "dislike_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "report_song",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remove_from_playlist",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_extend",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_cover",
+              "disabled": false,
+              "visible": true
+            },
+            {
+              "action_type": "remix_reuse_style",
+              "disabled": false,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "relative_index": 27,
+      "created_at": "2026-06-12T12:28:54.929Z"
+    }
+  ],
+  "image_url": "https://cdn2.suno.ai/image_ac9cc513-8325-495f-a5bd-03ce02118ed4.jpeg",
+  "num_total_results": 28,
+  "current_page": 1,
+  "is_owned": false,
+  "is_trashed": false,
+  "is_public": false,
+  "is_hidden": false,
+  "user_display_name": "Taisuke Fukuno",
+  "user_handle": "taisukefukuno858",
+  "user_avatar_image_url": "https://cdn1.suno.ai/sAura3.jpg",
+  "user_is_verified": false,
+  "description": "",
+  "reaction": "",
+  "upvote_count": 0,
+  "dislike_count": 0,
+  "flag_count": 0,
+  "skip_count": 0,
+  "play_count": 0,
+  "song_count": 0,
+  "total_duration": 4458.08,
+  "is_discover_playlist": false,
+  "clipIds": [
+    "ac9cc513-8325-495f-a5bd-03ce02118ed4",
+    "c3e048ee-ffcb-40a3-9d41-16e191d9788f",
+    "dcd0a8d4-dcb8-43f4-b4fe-691caaba5574",
+    "01a98c0c-b095-4b74-b1d4-59f6f8af534b",
+    "89cd93ee-e065-4f7e-9c4a-5f0f08341f32",
+    "fcd1ab34-e06f-4876-b837-3be870a9872f",
+    "c386ab18-7e67-4478-a1e9-b28e9020e39d",
+    "d31d8004-1798-4a75-a635-325c13fcf4ef",
+    "1da55d9a-8d5c-45c7-8258-3ec547fdb309",
+    "415c2490-be25-4975-9a49-243c53bbb85e",
+    "bd527295-89f2-4abb-a988-900075d1dd7d",
+    "50866730-6cbb-4514-bbdd-8af787231d51",
+    "8bb0d7c0-3d0f-4adc-8fa6-99e1ff275fd3",
+    "80e9ef9f-07b4-4377-ab2d-dba81c54748c",
+    "88fd8b0a-263b-4f94-8c9f-0d77809fca41",
+    "3bc71a4d-f5b4-4002-ac8d-368a5a67f858",
+    "76145fcf-76c3-4d08-ac07-fc6a284ae9af",
+    "d4cfea73-4317-43f6-ba21-821ca5e819a2",
+    "707d734d-c2ac-43e0-bc8f-475db8a626f3",
+    "1b4c81b4-79c8-489c-801a-64936e1c89ed",
+    "6b384ccd-b14f-450d-82e1-c070e7d04228",
+    "1c7fd4b6-0a1d-43be-a893-b49f9137289b",
+    "b9103687-c5f5-4724-ba8c-3e56227c8161",
+    "8e2787d7-105f-4722-bf18-f3cfa9bb10e5",
+    "6390f370-0f47-433c-925f-2db8fa562e36",
+    "67d806f0-e808-4688-a61b-c1c756289d31",
+    "8e21eb47-d57a-413d-9853-4aa78e02a42c",
+    "3123f037-d248-48af-bb75-5e85a27e3e3e"
+  ]
+}
